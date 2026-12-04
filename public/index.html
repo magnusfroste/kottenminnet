@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Kotten och minnesraden – minne och ordning, matematik FK–2</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-04">
+<meta name="description" content="Kotten visar en rad av nötter, bär, svampar och löv. När raden försvinner trycker barnet på samma saker i samma ordning. Tre nivåer med tre, fyra och fem saker, förinspelad röst och inga ord att läsa under spelet.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <div id="startkotte" aria-hidden="true"></div>
+    <h1>Kotten och minnesraden</h1>
+    <p class="starttext">Kotten lägger ut en rad med saker från skogen – ett ekollon, ett lingon, en svamp. Sakerna visas en i taget och försvinner sedan. Då gäller det att trycka på dem i samma ordning. Nivå 1 har tre saker, nivå 2 fyra och nivå 3 fem, med några lockbeten i lådan som inte hör till raden.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Förskoleklass och åk 1–3. En runda tar ungefär fem minuter.</p>
+    <div class="larare">
+      <h2>För dig som är vuxen</h2>
+      <p><strong>Lgr22, matematik åk 1–3:</strong> ”Naturliga tal och deras egenskaper samt hur talen delas upp och används för att ange antal och ordning.” (MA.1-3.1.1)</p>
+      <p>Appen tränar ordningsaspekten av den punkten: raden ska återges i samma ordning som den visades, och antalet saker i raden är det som styr svårigheten – tre, fyra, fem. Barnet måste hålla både vilka saker som fanns och i vilken ordning de kom, vilket är samma sak som att hålla ett antal i en följd.</p>
+      <p>Allt ritas i koden: ekollon, lingon, blåbär, svamp, löv, kotte, blomma och sten har olika form och färg, så de går att skilja även för den som inte läser. Instruktionerna sägs med förinspelad röst och visas med rörelse – en ring pulserar där nästa sak ska ligga. Ett fel kostar ingenting: raden visas igen och barnet får ett nytt försök. Stjärnan delas bara ut när raden blir rätt på första försöket.</p>
+      <p>Inga konton, ingen reklam, inga länkar ut och inga uppgifter om barn. Appen fungerar offline när den väl är laddad.</p>
+      <p class="rost">Röst: nst (Shipholms rösttjänst).</p>
+    </div>
+    <p class="version">Version 1 · uppdaterad 2026-12-04</p>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <button id="nivaKnapp" type="button" aria-label="Byt nivå">1</button>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor">0</span>
+  <span id="prickar" aria-hidden="true"></span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <canvas id="duk" role="img" aria-label="Kottens minnesrad: en rad med saker högst upp och en låda med saker att trycka på längst ned"></canvas>
+  <p id="talt" class="sr" aria-live="polite"></p>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <div id="rutaKotte" aria-hidden="true"></div>
+    <p id="rutaText"></p>
+    <p id="rutaSiffra"></p>
+    <button id="rutaKnapp" type="button" aria-label="Spela igen">▶</button>
+  </div>
+</div>
+
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>

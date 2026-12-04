@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Kotten och minnesraden">
+  <rect width="512" height="512" rx="112" fill="#2A6F7F"/>
+  <circle cx="128" cy="256" r="54" fill="#FBF7EF"/>
+  <circle cx="256" cy="256" r="54" fill="#E8B94A"/>
+  <circle cx="384" cy="256" r="54" fill="#FBF7EF"/>
+  <circle cx="430" cy="120" r="26" fill="#FBF7EF" opacity=".9"/>
+</svg>
