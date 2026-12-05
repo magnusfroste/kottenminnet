@@ -20,7 +20,7 @@ button{font-family:inherit;touch-action:manipulation;cursor:pointer}
 /* ---------- startskärm ---------- */
 #startskarm{position:fixed;inset:0;display:grid;place-items:center;background:var(--papper);z-index:50;overflow:auto;padding:16px}
 .startinre{max-width:680px;width:100%;text-align:center;padding:8px 4px 20px}
-#startkotte svg{width:104px;height:104px;display:block;margin:0 auto 4px}
+#startkotte img{width:104px;height:104px;display:block;margin:0 auto 4px}
 h1{font-size:1.9rem;margin:.2rem 0 .4rem;letter-spacing:.4px}
 .starttext{font-size:1.05rem;line-height:1.5;color:var(--ink);margin:.5rem 0;text-align:left}
 .starttext.liten{color:var(--damp);font-size:.95rem;text-align:center}
@@ -50,7 +50,7 @@ h1{font-size:1.9rem;margin:.2rem 0 .4rem;letter-spacing:.4px}
 /* ---------- slutruta (täcker allt, ogenomskinlig) ---------- */
 #ruta{position:fixed;inset:0;z-index:40;display:grid;place-items:center;background:var(--papper)}
 .ruteinre{text-align:center;padding:20px}
-#rutaKotte svg{width:132px;height:132px;display:block;margin:0 auto 8px}
+#rutaKotte img{width:132px;height:132px;display:block;margin:0 auto 8px}
 #rutaText{font-size:1.25rem;margin:.4rem 0;color:var(--ink)}
 #rutaSiffra{font-size:2rem;font-weight:800;color:var(--guld);margin:.2rem 0 .8rem}
 #rutaKnapp{min-height:72px;min-width:120px;font-size:1.6rem;background:var(--accent);color:#fff;
