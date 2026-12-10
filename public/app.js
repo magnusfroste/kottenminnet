@@ -420,7 +420,8 @@ function step(ms) {
     rita();
   } else if (S.fas === 'ratt') {
     S.t += ms;
-    if (S.t > 1000) { S.t = 0; nasta(); }
+    /* vidare först när rösten har läst klart (minst 1 s, högst 30 s) */
+    if (S.t > 1000 && (window.__rostTyst() || S.t > 30000)) { S.t = 0; nasta(); }
   } else if (S.fas === 'fel') {
     S.t += ms;
     if (S.t > 1500) {
